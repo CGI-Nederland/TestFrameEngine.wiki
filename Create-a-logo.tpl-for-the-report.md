@@ -1,0 +1,7 @@
+-          Save logo as bmp (256 colours) using Paint
+-          Drag the saved logo Logo onto an empty wordpad document
+-          Save the document in RTF format with name logo.tpl
+-          Open logo.tpl file in notepad
+-          Remove part on first line: {\rtf1\ansi\ansicpg1252\deff0\deflang1033 
+-          Remove on last line: }
+-          Save file
